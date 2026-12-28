@@ -1,11 +1,11 @@
 # Leave the Radio On
 
-A third-person adventure through time, built with Godot 4.
+[Download the Windows game](https://github.com/alishbamaqbool7-dot/leave-the-radio-on/archive/refs/heads/main.zip)
 
-**[Download the second edition for Windows x64](https://github.com/alishbamaqbool7-dot/leave-the-radio-on/releases/download/v2.0.0/Radio-Windows.zip)** (309 MB)
+1. Right-click the GitHub ZIP and choose **Extract All**.
+2. In the extracted folder, double-click **Extract Game.cmd**. It joins all seven parts, verifies the original ZIP and opens the Game folder.
+3. Open **LeaveTheRadioOn.exe**. Keep the PCK file beside it.
 
-1. Right-click the downloaded ZIP and select **Extract All**.
-2. Open the extracted folder and run `LeaveTheRadioOn.exe`. Keep `LeaveTheRadioOn.pck` beside it.
-3. Press **E** four times to tune the radio, then choose **New journey**.
+Alternatively, use 7-Zip to extract Radio.zip.001 with all seven parts in the folder.
 
-Use WASD to move, the mouse to look, E to interact, Tab for the journal and Esc for settings. The archive includes a full guide and asset credits.
+Press **E** four times to tune the radio. Use WASD to move, the mouse to look, E to interact, Tab for the journal and Esc for settings. The game includes credits and a full guide.
