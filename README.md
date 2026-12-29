@@ -22,8 +22,16 @@ The characters are fictional. The game depicts illness, war damage, displacement
 
 Walk with **WASD**. Turn with the mouse or arrow keys. Use **E** to interact, **Tab** for the notebook, and **Esc** for settings. After meeting the parents, tap **Space** to jump or hold it to glide. See **Read-me.txt** for the full controls and optional hints.
 
+## From the game
+
+![Yusuf reaches the river in the Garden](Garden.png)
+
+![Yusuf meets Bianca in Florence](Florence.png)
+
+![Night falls on the Garden](Night.png)
+
 ## File check
 
 SHA-256 of Radio-Ink-Windows.zip
 
-`64230f0d3960a769a1759139972335ceee1e05ec41207a87c1884aed770f90e7`
+`11dd3d95ea7c81d74486cf5a5dc070f577321817c9257aae2f3ebb3d6dfaeaf1`
