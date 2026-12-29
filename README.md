@@ -1,22 +1,29 @@
-# Leave the Radio On · Passage
+# Leave the Radio On · Ink
 
-[Download the Windows game](https://github.com/alishbamaqbool7-dot/leave-the-radio-on/archive/refs/heads/passage.zip)
+[**Download for Windows (64-bit, 38.8 MB)**](https://raw.githubusercontent.com/alishbamaqbool7-dot/leave-the-radio-on/ink/Radio-Ink-Windows.zip)
 
-The game is split into seven parts to fit GitHub's file size limit. The download above includes all seven.
+1. Right-click **Radio-Ink-Windows.zip** and choose **Extract All**. Use a new folder.
+2. Open **LeaveTheRadioOn.exe** in that folder. Keep **LeaveTheRadioOn.pck** beside it.
+3. Press **E** to begin. **R** resumes an Ink save from the title.
 
-1. Right-click the downloaded ZIP and choose **Extract All**. Use a fresh folder.
-2. Open the extracted folder and double-click **Extract Game.cmd**. It joins the parts, verifies the SHA-256 checksum, and opens the Game folder.
-3. Open **LeaveTheRadioOn.exe**. Keep the PCK file beside it.
+You only need this one ZIP. This unsigned build requires OpenGL 3.3. Ink keeps its own save separate from [Passage](https://github.com/alishbamaqbool7-dot/leave-the-radio-on/tree/passage).
 
-Alternatively, open **Radio.zip.001** in 7-Zip with the seven parts in the same folder and extract the contents.
+![Mariam remembers Yusuf's red shirt in the opening wedding photograph](Wedding.png)
 
-Press **E** to begin, **R** to resume, **Tab** for the map and journal, and **Esc** for controls. If the characters are invisible on your computer, **F8** at the title or while walking switches to a simpler character model.
+## Two knocks and a name
 
-The 64-bit Windows executable is unsigned and requires OpenGL 3.3. The game includes an optional hints section, credits and licences. Passage keeps its own save separate from the previous build.
+In 2077, Yusuf and Mariam share a room under a ruined hospital in Lahore. Their pocket radio picks up a signal from a place where time hasn't started yet. Before Yusuf leaves, they agree on a way to recognise each other if he ever makes it home.
 
-## The journey
+The six acts take you from the Garden to plague-stricken Italy, the Kindertransport, Hiroshima and Nagasaki, New York and Kabul, and four encounters with the same emergency system in Lahore. Ink adds 14 places to explore, with people to escort, mirrors to turn and rivers to cross. What you do along the way can change the ending.
 
-Yusuf and Mariam are alone under a ruined hospital in Lahore. A signal from a pocket radio takes Yusuf to the Garden, the Black Death, Nazi persecution and the Kindertransport, Hiroshima and Nagasaki, September 11 and its aftermath, and four turning points in the history of a fictional emergency AI. This game contains depictions of illness, war damage and displacement.
+The characters are fictional. The game depicts illness, war damage, displacement, antisemitic persecution and loss.
 
-[Previous edition](https://github.com/alishbamaqbool7-dot/leave-the-radio-on/tree/main)
+## At the controls
 
+Walk with **WASD**. Turn with the mouse or arrow keys. Use **E** to interact, **Tab** for the notebook, and **Esc** for settings. After meeting the parents, tap **Space** to jump or hold it to glide. See **Read-me.txt** for the full controls and optional hints.
+
+## File check
+
+SHA-256 of Radio-Ink-Windows.zip
+
+`64230f0d3960a769a1759139972335ceee1e05ec41207a87c1884aed770f90e7`
